@@ -8,3 +8,15 @@ In het college Workshop CSS voor Styleguides wordt uitgelegd hoe je CSS slimmer 
 * Voeg comments toe waar nodig
 * Denk ik componenten (partials en blokken)
 
+![image](https://user-images.githubusercontent.com/54691201/205276862-76d33720-54e0-409a-9a7c-ae32b6ddfc16.png)
+
+Ik had geprobeerd om mijn class namen volgens de BAM te noemen is wat duidelijk voor mij en voor als iemand gaat in mijn code werken.
+ik gebruik ook ondertussen commentes om te onderscheiden van de pages.
+voor deze project had ik media query gebruikt 
+
+![image](https://user-images.githubusercontent.com/54691201/205277921-53b6f815-289f-4c8c-b726-4ecf937c465a.png)
+
+ik weet veel hoe werkt container query maar ik vind te nog lastig om nu aan te passen in deze project.
+misschien in de volgende project zal ik t gebruiken
+
+
